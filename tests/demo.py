@@ -40,3 +40,21 @@ for name, data in [
     ),
 ]:
     Path("docs/" + name + ".png").write_bytes(render(adapt(data, {})))
+
+games = scene("PCM", "5.1", "FL C FR SW SL SR", "4K · 120 Hz · VRR", "HDR10", "Game")
+games["mode"]["state"] = "Dolby Surround"
+off = dict(
+    avr=dict(state="off"),
+    tv=dict(state="on", app_id="com.netflix.ninja"),
+    hdr=dict(state="Dolby Vision"),
+)
+live = dict(
+    games,
+    avr=dict(state="on", source="TV Audio", is_volume_muted=True),
+    external=dict(state="Satellite · HDMI 2"),
+    tv_video=dict(state="1080p · 50 Hz"),
+    hdr=dict(state="SDR"),
+    audio=dict(state="Dolby Digital"),
+)
+for name, case in [("gaming", games), ("standby", off), ("satellite", live)]:
+    Path("docs/" + name + ".png").write_bytes(render(adapt(case, {}), language="de"))

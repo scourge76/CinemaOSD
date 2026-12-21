@@ -1,5 +1,7 @@
 <img src="docs/mark.svg" width="72" alt="CinemaOSD">
 
+[Setup screenshots and six signal examples](docs/walkthrough.md) · [Denon model matrix](docs/compatibility.md)
+
 [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=scourge76&repository=CinemaOSD&category=integration)
 
 # CinemaOSD for Home Assistant

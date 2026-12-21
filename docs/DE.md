@@ -1,5 +1,7 @@
 # CinemaOSD für Home Assistant
 
+[Einrichtung mit Screenshots und sechs Beispielen](walkthrough.md) · [Denon-Modellübersicht](compatibility.md)
+
 [![In HACS öffnen](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=scourge76&repository=CinemaOSD&category=integration)
 
 [English](../README.md) · [Beispiele und Tests](examples.md)
