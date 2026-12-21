@@ -29,7 +29,7 @@ for name, data in [
             "FL C FR SW SL SR TML TMR",
             "4K · 23.976 Hz",
             "Dolby Vision",
-            "Apple TV",
+            "Apple TV · HDMI 1",
         ),
     ),
     (
@@ -39,9 +39,11 @@ for name, data in [
         ),
     ),
 ]:
-    Path("docs/" + name + ".png").write_bytes(render(adapt(data, {})))
+    Path("docs/" + name + ".png").write_bytes(
+        render(adapt(data, {"subs": 2}), width=960)
+    )
 
-games = scene("PCM", "5.1", "FL C FR SW SL SR", "4K · 120 Hz · VRR", "HDR10", "Game")
+games = scene("PCM", "5.1", "FL C FR SW SL SR", "4K · 120 Hz · VRR", "HDR10", "PS5 Pro")
 games["mode"]["state"] = "Dolby Surround"
 off = dict(
     avr=dict(state="off"),
@@ -51,10 +53,12 @@ off = dict(
 live = dict(
     games,
     avr=dict(state="on", source="TV Audio", is_volume_muted=True),
-    external=dict(state="Satellite · HDMI 2"),
+    external=dict(state="Sky · HDMI 2"),
     tv_video=dict(state="1080p · 50 Hz"),
     hdr=dict(state="SDR"),
     audio=dict(state="Dolby Digital"),
 )
 for name, case in [("gaming", games), ("standby", off), ("satellite", live)]:
-    Path("docs/" + name + ".png").write_bytes(render(adapt(case, {}), language="de"))
+    Path("docs/" + name + ".png").write_bytes(
+        render(adapt(case, {"subs": 2}), width=960, language="de")
+    )

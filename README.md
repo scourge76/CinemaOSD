@@ -10,7 +10,7 @@
 
 Press a button to see what the receiver gets and which speakers it drives. CinemaOSD reads existing Home Assistant entities, renders a PNG locally and updates an image entity. Optionally, it sends the same frame to QuickBars on Android TV or Google TV.
 
-![Alternating PCM, Dolby Atmos and DTS:X signal views](docs/demo.gif)
+![Alternating AVR signal views](docs/demo.gif)
 
 The first frame uses a sanitized AVR snapshot. The HDMI examples use simulated signals. The animation demonstrates separate requests. Playback changes do not trigger pop-ups by default.
 
@@ -36,7 +36,7 @@ The first frame uses a sanitized AVR snapshot. The HDMI examples use simulated s
 3. For dashboard use, leave both QuickBars fields blank. For TV overlays, connect [QuickBars](https://quickbars.app/) to HA, enable notifications and overlay permission, enter the QuickBars target ID and the HA origin reachable from the TV, e.g. `http://homeassistant.local:8123`. Use a trusted network and HTTPS when supported. No path, token or account details.
 4. Run `cinemaosd.show` under Developer Tools → Actions. Add the resulting image entity to a picture card. Use the integration menu → Reconfigure to change settings.
 
-HACS custom repository installation is intended once the repository is hosted. Select the repository URL, category Integration, download and restart. Manual installation is the tested layout. This is an independent preview, not a HACS default listing.
+Use the HACS button above, or add this GitHub project as a custom repository. Select the repository URL, category Integration, download and restart. Manual installation is the tested layout. This is an independent preview, not a HACS default listing.
 
 ## Signal sources
 
@@ -51,7 +51,7 @@ HACS custom repository installation is intended once the repository is hosted. S
 
 A possible sensor provider is [Denon AVR Diagnostics](https://github.com/dr-apple/ha-denon-avr-diagnostics). Verify entity attributes before installation. The standard media player alone does not provide the required channel lists. The integration does not poll AVR hardware.
 
-When the selected AVR input matches TV Audio, the TV provides the source. Recognized internal apps suppress HDMI information. Otherwise the receiver supplies source and HDMI data. HDR always comes from the chosen TV sensor. Layout labels preserve the AVR report. A subwoofer override expands a reported SW into physical output labels, without measuring individual sound levels.
+When the selected AVR input matches TV Audio, the TV provides the source. Recognized internal apps suppress HDMI information. Otherwise the receiver supplies source and HDMI data. HDR always comes from the chosen TV sensor. Yellow marks incoming channels, green marks active outputs and grey marks inactive positions. The optional preset sensor displays 1 or 2. A subwoofer override changes the output layout label to show physical units. A 4.1.4 signal can therefore appear as 4.2.4 with two subs. This is not a level meter. SDR is omitted. Add a port suffix such as HDMI 2 to the source name to display the connector.
 
 ## Compatibility and privacy
 
@@ -62,3 +62,5 @@ When the selected AVR input matches TV Audio, the TV provides the source. Recogn
 - To remove, delete the integration entry, remove the directory and restart. Other integrations and devices remain untouched.
 
 [Setup, troubleshooting and tests](docs/examples.md) · [MIT](LICENSE) · [DejaVu font terms](custom_components/cinemaosd/FONT-LICENSE.txt)
+
+Brand marks identify the selected source or signal. They belong to their respective owners and are excluded from the MIT license. No endorsement is implied.

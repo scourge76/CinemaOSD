@@ -22,9 +22,10 @@ async def main():
                 for k in SNAP
             },
             "receiver": "DEMO",
+            "preset": "sensor.preset",
             "subs": 2,
-            "width": 720,
-            "position": "top_left",
+            "width": 960,
+            "position": "bottom_right",
             "language": "en",
             "duration": 6,
             "tv_source": "TV Audio",
@@ -51,6 +52,7 @@ async def main():
             print(entry.state)
             for k, v in SNAP.items():
                 ha.states.async_set(opt[k], v["state"], v)
+            ha.states.async_set("sensor.preset", "2")
             events = []
             ha.bus.async_listen("quickbars.notify", events.append)
             await ha.services.async_call("cinemaosd", "show", {}, blocking=True)

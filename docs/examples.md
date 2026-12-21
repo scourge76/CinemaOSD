@@ -52,4 +52,4 @@ PYTHONPATH=. python tests/demo.py
 ![Example Atmos signal](atmos.png)
 ![Example DTS signal](dts.png)
 
-Both examples are simulated. App and codec names identify the reported signals. No official brand artwork is bundled.
+Both examples are simulated. App and codec names identify the reported signals. Logos identify formats and sources. Brand assets are excluded from the MIT license.

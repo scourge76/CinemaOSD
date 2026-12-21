@@ -118,3 +118,43 @@ class Runtime(unittest.IsolatedAsyncioTestCase):
         for _ in range(10):
             v.add(b"x", 10)
         self.assertEqual(len(v.images), 8)
+
+
+class TelevisionLayout(unittest.TestCase):
+    def test_original_grid(self):
+        from io import BytesIO
+        from PIL import Image
+
+        frame = Image.open(BytesIO(render(adapt(SNAP, options()), 960, "de")))
+        self.assertEqual(frame.size, (960, 410))
+        pixels = set(frame.getdata())
+        for rgb in [
+            (255, 225, 90, 255),
+            (112, 179, 43, 255),
+            (56, 61, 68, 255),
+            (255, 0, 51, 255),
+        ]:
+            self.assertIn(rgb, pixels)
+
+    def test_video_size(self):
+        from io import BytesIO
+        from PIL import Image
+
+        for source in ["PS5 Pro", "Sky HDMI 2", "Apple TV", "Shield TV", "Blu-ray"]:
+            s = adapt(
+                dict(
+                    SNAP,
+                    avr=dict(state="on", source=source),
+                    video=dict(state="4K · 120 Hz · VRR"),
+                    hdr=dict(state="HDR10+"),
+                    audio=dict(state="Dolby Atmos"),
+                ),
+                options(),
+            )
+            self.assertEqual(Image.open(BytesIO(render(s, 720))).size, (720, 308))
+
+    def test_preset(self):
+        self.assertEqual(adapt(dict(SNAP, preset={"state": "2"}), {})["preset"], "2")
+        self.assertEqual(
+            adapt(dict(SNAP, preset={"state": "unknown"}), {})["preset"], ""
+        )

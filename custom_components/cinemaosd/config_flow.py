@@ -7,7 +7,7 @@ from homeassistant.helpers import selector
 from . import DOMAIN
 
 REQUIRED = ["avr", "tv", "audio", "mode", "input", "output"]
-OPTIONAL = ["power", "video", "tv_video", "hdr", "external"]
+OPTIONAL = ["power", "video", "tv_video", "hdr", "preset", "external"]
 POSITIONS = ["top_left", "top_right", "bottom_left", "bottom_right"]
 
 

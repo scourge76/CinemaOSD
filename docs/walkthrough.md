@@ -26,7 +26,7 @@ The first image is an actual HA dashboard image response based on anonymized rec
 
 Das erste Bild wurde über die HA-Bildentität mit anonymisierten Messwerten abgerufen. Die fünf weiteren Beispiele zeigen simulierte Signalzustände. Die Bilder zeigen den Inhalt der Anzeige, keine TV-Fotos.
 
-### YouTube · Stereo → Auro-3D
+### YouTube · Stereo → Auro-Matic
 
 ![Stereo upmix](dashboard.png)
 
@@ -44,13 +44,13 @@ Film mit Dolby Vision und Bildfrequenz vom HDMI-Sensor. The AVR provides the HDM
 
 7.1 am Eingang, andere Lautsprecherbelegung am Ausgang. Input and output layouts can differ.
 
-### Konsole / Console · 120 Hz
+### PS5 Pro · 120 Hz
 
 ![Game](gaming.png)
 
 VRR und 120 Hz erscheinen, wenn der gewählte Sensor sie meldet. VRR and refresh rate come from the selected sensor.
 
-### Satellit / Satellite · HDMI 2
+### Sky · HDMI 2
 
 ![Satellite](satellite.png)
 
