@@ -1,0 +1,69 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "CinemaOSD",
+        "description": "Die Kanalsensoren benötigen das Attribut channels.",
+        "data": {
+          "receiver": "QuickBars-ID",
+          "base_url": "HA-Basis-URL aus Sicht des TVs (mit http oder https und Port)",
+          "avr": "AV-Receiver",
+          "tv": "Fernseher (Android TV Remote)",
+          "audio": "Audio-Eingangsformat",
+          "mode": "Klangmodus",
+          "input": "Eingangskanäle",
+          "output": "Aktive Ausgangskanäle",
+          "power": "AVR-Stromstatus",
+          "video": "HDMI-Signal des AVR",
+          "tv_video": "HDMI-Signal des TVs",
+          "hdr": "HDR-Modus des TVs",
+          "external": "Externe Quelle am TV (nur bei HDMI aktiv)",
+          "tv_source": "Name des TV-Eingangs am AVR",
+          "position": "Position",
+          "language": "Sprache",
+          "duration": "Dauer (Sekunden)",
+          "width": "Bildbreite (Pixel)",
+          "subs": "Subwoofer am Ausgang (0 = automatisch)"
+        }
+      },
+      "reconfigure": {
+        "title": "CinemaOSD",
+        "description": "Die Kanalsensoren benötigen das Attribut channels.",
+        "data": {
+          "receiver": "QuickBars-ID",
+          "base_url": "HA-Basis-URL aus Sicht des TVs (mit http oder https und Port)",
+          "avr": "AV-Receiver",
+          "tv": "Fernseher (Android TV Remote)",
+          "audio": "Audio-Eingangsformat",
+          "mode": "Klangmodus",
+          "input": "Eingangskanäle",
+          "output": "Aktive Ausgangskanäle",
+          "power": "AVR-Stromstatus",
+          "video": "HDMI-Signal des AVR",
+          "tv_video": "HDMI-Signal des TVs",
+          "hdr": "HDR-Modus des TVs",
+          "external": "Externe Quelle am TV (nur bei HDMI aktiv)",
+          "tv_source": "Name des TV-Eingangs am AVR",
+          "position": "Position",
+          "language": "Sprache",
+          "duration": "Dauer (Sekunden)",
+          "width": "Bildbreite (Pixel)",
+          "subs": "Subwoofer am Ausgang (0 = automatisch)"
+        }
+      }
+    },
+    "error": {
+      "invalid": "Basis-URL und QuickBars-ID prüfen."
+    },
+    "abort": {
+      "single_instance_allowed": "Bereits eingerichtet.",
+      "reconfigure_successful": "Gespeichert."
+    }
+  },
+  "services": {
+    "show": {
+      "name": "Heimkino-Info anzeigen",
+      "description": "Aktualisiert das Dashboard und sendet das Bild optional an QuickBars."
+    }
+  }
+}

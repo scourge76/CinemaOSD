@@ -1,0 +1,69 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "CinemaOSD",
+        "description": "Channel sensors need a channels attribute.",
+        "data": {
+          "receiver": "QuickBars ID",
+          "base_url": "HA base URL reachable from TV (include scheme and port)",
+          "avr": "AV receiver",
+          "tv": "TV (Android TV Remote)",
+          "audio": "Audio input format",
+          "mode": "Sound mode",
+          "input": "Input channels",
+          "output": "Active output channels",
+          "power": "AVR power",
+          "video": "AVR HDMI signal",
+          "tv_video": "TV HDMI signal",
+          "hdr": "TV HDR mode",
+          "external": "External TV source (active only on HDMI)",
+          "tv_source": "TV input name on AVR",
+          "position": "Position",
+          "language": "Language",
+          "duration": "Duration (seconds)",
+          "width": "Image width (pixels)",
+          "subs": "Output subwoofers (0 = auto)"
+        }
+      },
+      "reconfigure": {
+        "title": "CinemaOSD",
+        "description": "Channel sensors need a channels attribute.",
+        "data": {
+          "receiver": "QuickBars ID",
+          "base_url": "HA base URL reachable from TV (include scheme and port)",
+          "avr": "AV receiver",
+          "tv": "TV (Android TV Remote)",
+          "audio": "Audio input format",
+          "mode": "Sound mode",
+          "input": "Input channels",
+          "output": "Active output channels",
+          "power": "AVR power",
+          "video": "AVR HDMI signal",
+          "tv_video": "TV HDMI signal",
+          "hdr": "TV HDR mode",
+          "external": "External TV source (active only on HDMI)",
+          "tv_source": "TV input name on AVR",
+          "position": "Position",
+          "language": "Language",
+          "duration": "Duration (seconds)",
+          "width": "Image width (pixels)",
+          "subs": "Output subwoofers (0 = auto)"
+        }
+      }
+    },
+    "error": {
+      "invalid": "Check base URL and QuickBars ID."
+    },
+    "abort": {
+      "single_instance_allowed": "Already configured.",
+      "reconfigure_successful": "Saved."
+    }
+  },
+  "services": {
+    "show": {
+      "name": "Show cinema overlay",
+      "description": "Update the dashboard image and optionally send it to QuickBars."
+    }
+  }
+}
