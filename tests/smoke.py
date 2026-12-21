@@ -61,7 +61,7 @@ async def main():
                 async with session.get(events[0].data["image_url"]) as res:
                     body = await res.read()
                     assert res.status == 200 and body.startswith(b"\x89PNG"), res.status
-                    Path("docs/live.png").write_bytes(body)
+                    Path("docs/tv-v020/live.png").write_bytes(body)
             picture = ha.states.get("image.cinemaosd")
             assert picture and picture.state != "unknown", picture
             async with (
@@ -91,7 +91,7 @@ async def main():
                 ) as resp,
             ):
                 assert resp.status == 200
-                Path("docs/dashboard.png").write_bytes(await resp.read())
+                Path("docs/tv-v020/dashboard.png").write_bytes(await resp.read())
             print("PASS")
         finally:
             await ha.async_stop()

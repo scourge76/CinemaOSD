@@ -39,7 +39,7 @@ for name, data in [
         ),
     ),
 ]:
-    Path("docs/" + name + ".png").write_bytes(
+    Path("docs/tv-v020/" + name + ".png").write_bytes(
         render(adapt(data, {"subs": 2}), width=960)
     )
 
@@ -59,6 +59,6 @@ live = dict(
     audio=dict(state="Dolby Digital"),
 )
 for name, case in [("gaming", games), ("standby", off), ("satellite", live)]:
-    Path("docs/" + name + ".png").write_bytes(
+    Path("docs/tv-v020/" + name + ".png").write_bytes(
         render(adapt(case, {"subs": 2}), width=960, language="de")
     )

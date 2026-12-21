@@ -8,7 +8,7 @@
 
 Welche Kanäle kommen am Verstärker an und welche Lautsprecher nutzt er nach der Signalverarbeitung? Ein Tastendruck zeigt beides im Dashboard und auf Wunsch direkt im Fernsehbild.
 
-![Deutsche HA-Ausgabe mit PCM und Auro-Matic](dashboard.png)
+![Deutsche HA-Ausgabe mit PCM und Auro-Matic](tv-v020/dashboard.png)
 
 Dieses Bild wurde über die Bild-Entität der Testinstallation abgerufen. Die anonymisierten Werte stammen von einem Denon. Der Receiver meldet 4.1.4 mit einem Basskanal. Mit zwei konfigurierten Subwoofern zeigt der Ausgang 4.2.4 mit SW1 und SW2. Gelb steht für Eingang, Grün für Ausgang, Grau für inaktiv. Die Zahl im Kreis kommt vom optionalen Preset-Sensor (1 oder 2). SDR wird ausgeblendet. Für eine HDMI-Kennzeichnung den Port im Quellnamen angeben, etwa Sky HDMI 2. Die Anzeige zeigt keine gemessenen Einzelpegel.
 

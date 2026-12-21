@@ -10,7 +10,7 @@
 
 Press a button to see what the receiver gets and which speakers it drives. CinemaOSD reads existing Home Assistant entities, renders a PNG locally and updates an image entity. Optionally, it sends the same frame to QuickBars on Android TV or Google TV.
 
-![Alternating AVR signal views](docs/demo.gif)
+![Alternating AVR signal views](docs/tv-v020/demo.gif)
 
 The first frame uses a sanitized AVR snapshot. The HDMI examples use simulated signals. The animation demonstrates separate requests. Playback changes do not trigger pop-ups by default.
 

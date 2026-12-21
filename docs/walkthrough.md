@@ -8,13 +8,13 @@ Einstellungen → Geräte & Dienste → Integration hinzufügen → CinemaOSD. S
 
 Settings → Devices & services → Add integration → CinemaOSD. Use Reconfigure for changes. These screenshots show the German interface in a local test instance with example entities.
 
-![Home Assistant integration menu](setup-menu.png)
+![Home Assistant integration menu](tv-v020/setup-menu.png)
 
 ## 2 · Eingänge und Anzeige / Signals and display
 
 | Signalquellen / Sources | Darstellung / Display |
 | --- | --- |
-| ![QuickBars and entities](setup-inputs.png) | ![Position, language, size](setup-options.png) |
+| ![QuickBars and entities](tv-v020/setup-inputs.png) | ![Position, language, size](tv-v020/setup-options.png) |
 
 Links die eigenen Entitäten auswählen. DEMO und die Beispieladresse ersetzen oder für den reinen Dashboard-Betrieb beide Felder leer lassen. Rechts Position, Sprache, Dauer, Breite und Subwoofer festlegen. [QuickBars installieren](https://play.google.com/store/apps/details?id=dev.trooped.tvquickbars) und [TV-Benachrichtigungen einrichten](https://quickbars.app/guide) nur für das TV-Overlay.
 
@@ -28,36 +28,36 @@ Das erste Bild wurde über die HA-Bildentität mit anonymisierten Messwerten abg
 
 ### YouTube · Stereo → Auro-Matic
 
-![Stereo upmix](dashboard.png)
+![Stereo upmix](tv-v020/dashboard.png)
 
 Zwei Eingangskanäle, zusätzliche aktive Höhenkanäle und zwei konfigurierte Subwoofer. The input stays stereo while the receiver expands the output.
 
 ### Apple TV · Dolby Atmos
 
-![Dolby Vision movie](atmos.png)
+![Dolby Vision movie](tv-v020/atmos.png)
 
 Film mit Dolby Vision und Bildfrequenz vom HDMI-Sensor. The AVR provides the HDMI signal and the TV provides HDR.
 
 ### Blu-ray · DTS:X
 
-![Blu-ray](dts.png)
+![Blu-ray](tv-v020/dts.png)
 
 7.1 am Eingang, andere Lautsprecherbelegung am Ausgang. Input and output layouts can differ.
 
 ### PS5 Pro · 120 Hz
 
-![Game](gaming.png)
+![Game](tv-v020/gaming.png)
 
 VRR und 120 Hz erscheinen, wenn der gewählte Sensor sie meldet. VRR and refresh rate come from the selected sensor.
 
 ### Sky · HDMI 2
 
-![Satellite](satellite.png)
+![Satellite](tv-v020/satellite.png)
 
 Direkte HDMI-Verbindung zum TV, Ton über TV Audio, Receiver stumm. The TV supplies the picture details while the AVR is muted.
 
 ### Netflix · AVR aus / AVR off
 
-![Receiver off](standby.png)
+![Receiver off](tv-v020/standby.png)
 
 Die App und Dolby Vision bleiben sichtbar. Kein alter Lautsprecherstatus wird übernommen. Stale speaker data is hidden.

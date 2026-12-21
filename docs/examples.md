@@ -49,7 +49,7 @@ PYTHONPATH=. python tests/smoke.py
 PYTHONPATH=. python tests/demo.py
 ```
 
-![Example Atmos signal](atmos.png)
-![Example DTS signal](dts.png)
+![Example Atmos signal](tv-v020/atmos.png)
+![Example DTS signal](tv-v020/dts.png)
 
 Both examples are simulated. App and codec names identify the reported signals. Logos identify formats and sources. Brand assets are excluded from the MIT license.
